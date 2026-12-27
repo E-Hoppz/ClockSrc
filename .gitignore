@@ -1,0 +1,29 @@
+# Valve game data: user supplies own real Half-Life copy, never commit
+valve/*
+!valve/README.md
+cstrike/
+*.bsp
+*.mdl
+*.spr
+*.wad
+*.pak
+*.nod
+*.nav
+*.cdi
+*.gdi
+
+# Build artifacts
+*.o
+*.d
+*.a
+*.BIN
+IP.BIN
+1ST_READ.BIN
+xash
+TIMEPIECE_Editor
+TIMEPIECE_Editor.exe
+*.dll
+*.exe
+.DS_Store
+manifest-valve-assets-*.csv
+*.bak-*
