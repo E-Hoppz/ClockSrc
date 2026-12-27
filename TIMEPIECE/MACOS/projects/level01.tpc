@@ -1,0 +1,23 @@
+[Workspace]
+CameraPos 0.0 45.0 160.0
+CameraRot 12.0 0.0 0.0
+GridSnap 1
+GridUnits 8.0
+AudioDeckTime 0.0
+
+[Brushes] 6
+-256.0 -64.0 -256.0 256.0 -16.0 256.0 4278521888 water_deep 1
+-256.0 -16.0 -256.0 256.0 0.0 256.0 4278216345 water_crest 1
+-48.0 0.0 -48.0 48.0 8.0 48.0 4279969826 stage_deck 0
+-20.0 8.0 -12.0 20.0 20.0 12.0 4278801702 dj_console 0
+-64.0 0.0 -16.0 -52.0 48.0 16.0 4279571736 sound_tower_l 0
+52.0 0.0 -16.0 64.0 48.0 16.0 4279571736 sound_tower_r 0
+
+[Entities] 7
+info_player_start 0.0 14.0 140.0 0.0 0.0 0.0 player_spawn none
+heart_mesh_3d 0.0 26.0 0.0 0.0 0.0 0.0 metallic_pink_heart none
+frog_mascot 0.0 20.0 -8.0 0.0 0.0 0.0 dj_froghouse none
+celestial_sun 0.0 160.0 -220.0 0.0 0.0 0.0 glowing_sun none
+light_environment 0.0 180.0 0.0 45.0 45.0 0.0 sky_lighting none
+trigger_chrono_relay 0.0 8.0 0.0 0.0 0.0 0.0 sub_bass_drop metallic_pink_heart
+trigger_particle_sparks 0.0 26.0 0.0 0.0 0.0 0.0 sparkle_emitter none
